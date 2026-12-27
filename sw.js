@@ -2,8 +2,8 @@
 // Preview build: content awaits specialist medical review and Dr Ayman's approval.
 // Caches the app shell and same-origin assets for offline reopening.
 // Videos and external source links always need a connection and are never cached.
-const CACHE = "med-atlas-ebd48bf953";
-const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./assets/icon-192-0xn8yq5v.png", "./assets/icon-512-r95nmjx8.png", "./assets/icon-maskable-512-srnafz4p.png", "./assets/index-d6w55pp3.js", "./assets/index-8wb69vch.css"];
+const CACHE = "med-atlas-9c0f30d5b7";
+const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./assets/icon-192-0xn8yq5v.png", "./assets/icon-512-r95nmjx8.png", "./assets/icon-maskable-512-srnafz4p.png", "./assets/index-kk22qv6n.js", "./assets/index-jvc36k25.css"];
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(CORE)).then(() => self.skipWaiting())
